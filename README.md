@@ -35,7 +35,7 @@ CrieffMap uses the game's own `IsInInstance()` check on every zone transition. A
 
 ## Installation
 
-CrieffMap supports retail WoW (Midnight, patch 12.1, Interface 120100).
+CrieffMap supports retail WoW (Midnight, patch 12.1.7, Interface 120107).
 
 Download the latest release zip from the [Releases page](https://github.com/rkst/CrieffMap/releases) and extract it into `World of Warcraft/_retail_/Interface/AddOns/`.
 
